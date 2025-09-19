@@ -1,0 +1,16 @@
+{
+  "soldier2": {
+    "temperature": 38.2,
+    "heartRate": 85,
+    "bloodOxygen": 97,
+    "bloodPressure": {
+      "systolic": 120,
+      "diastolic": 80
+    },
+    "location": {
+      "latitude": 20.223325,
+      "longitude": 85.774675
+    },
+    "lastUpdated": "2025-09-18T22:10:00Z"
+  }
+}

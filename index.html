@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Soldier Health Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    Soldier Health Monitoring Dashboard
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Soldier Body Map -->
+    <section class="body-map" id="bodyMap"></section>
+
+    <!-- Vitals Section -->
+    <section class="vitals">
+      <div class="card">
+        <h3>🌡 Temperature</h3>
+        <div class="value" id="tempValue">-- °C</div>
+        <div class="status" id="tempStatus">No Data</div>
+      </div>
+
+      <div class="card">
+        <h3>❤️ Heart Rate</h3>
+        <div class="value" id="heartValue">-- BPM</div>
+        <div class="status" id="heartStatus">No Data</div>
+      </div>
+
+      <div class="card">
+        <h3>🫁 Oxygen</h3>
+        <div class="value" id="oxygenValue">-- %</div>
+        <div class="status" id="oxygenStatus">No Data</div>
+      </div>
+
+      <div class="card">
+        <h3>🩸 Blood Pressure</h3>
+        <div class="value" id="pressureValue">-- mmHg</div>
+        <div class="status" id="pressureStatus">No Data</div>
+      </div>
+
+      <div class="card">
+        <h3>💓 Pulse Rate</h3>
+        <div class="value" id="pulseValue">-- BPM</div>
+        <div class="status" id="pulseStatus">No Data</div>
+      </div>
+
+      <div class="card">
+        <h3>📈 ECG</h3>
+        <div class="value" id="ecgValue">-- mV</div>
+        <div class="status" id="ecgStatus">No Data</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <h3>📍 Live Location</h3>
+    <div id="map"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    ⚡ Hackathon Project - Soldier Health Monitoring System ⚡  
+    <div class="last-updated">Last Updated: <span id="lastUpdated">Never</span></div>
+  </footer>
+
+  <!-- Firebase + Script -->
+  <script type="module" src="script.js"></script>
+
+  <!-- Google Maps -->
+  <script async defer
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBzyWV-bq43sCVT0qekbAJOKxeWDC7v8aE&callback=initMap">
+  </script>
+</body>
+</html>
